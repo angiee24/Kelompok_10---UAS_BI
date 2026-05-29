@@ -76,7 +76,7 @@ BlueBank/
 ├── config/
 │   └── database.php       # Konfigurasi koneksi database & BASE_URL
 ├── database/
-│   └── bluebank_dss.sql   # File SQL skema database & data awal (dump)
+│   └── bluebank_dss.sql   # File SQL skema database & data awal
 ├── public/
 │   ├── css/               # Kumpulan stylesheet CSS modern
 │   ├── js/                # Logika JavaScript frontend & visualisasi grafik
